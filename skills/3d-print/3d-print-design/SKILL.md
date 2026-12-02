@@ -14,6 +14,9 @@ description: Design rules and verification for FDM-printed parts (written around
   - PLA for stiff, detailed parts and print-in-place hinges. PETG strings and
     can fuse a 0.3 mm gap.
   - PETG where heat matters: wax seals, anything left in a car.
+  - Silk PLA strings far more than a matte PLA or PETG on lattices and lace. Design its gaps big
+    and its hops few before touching temperature or retraction (`references/lessons.md`, *Silk PLA
+    and stringing*).
 - For the owner's own prints, write a numbered Bambu Studio walkthrough in the
   project README (see `signature-embosser/README.md`). They have no 3D
   experience.

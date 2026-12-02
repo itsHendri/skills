@@ -431,6 +431,21 @@ Each section is what was learned printing one kind of part. Read the section tha
   (`reduce_crossing_wall`, Quality › Advanced) and the overhang fan at about 80 %
   (`overhang_fan_speed`, a filament setting: list it in `different_settings_to_system[1]`).
 
+## Silk PLA and stringing (from the Lisbon Tag trophy and the azulejo inserts, 2026-12-02)
+- **The shape decides, not the settings.** A fine lattice tube printed well in PETG Matte (moss
+  pole) but webbed inside in silk PLA (the trophy) at the preset's 220 °C / 0.5 mm, at 210 / 0.8,
+  and at 205 °C / 1.2 mm retraction / 0.2 mm Z hop. Thin silk lace with small gaps strung too.
+  A flat silk tile with 35 mm cells, 5 mm tall, one connected piece, printed clean at the plain
+  210 / 0.8: the owner's best silk print.
+- **Why (the owner's read, watching it print):** across a short gap the thread reaches the other
+  side and sticks before it snaps; across a big gap it snaps in mid-air. So small gaps and short
+  hops make webs, big openings don't.
+- **Before changing temperature or retraction, count the hops.** Parse the sliced G-code: travel
+  moves over 2 mm per layer, and those crossing a hollow. The trophy tube made about 23,000 over
+  2 mm (about 500 straight across the tube). If the count is high, change the design: bigger
+  openings, fewer separate islands per layer, lower height. Dry the spool first (50 °C, 6 to 8 h).
+- Strings left on a finished print come off with a mini heat gun on low, in quick passes.
+
 ## Device stands and slots (from `macbook-server-stand`, 2026-11-07)
 - **Research the bought ones first and name them in the options:** BookArc, BookArc Flex,
   mTower, Grovemade. The owner picks faster from "like X, but…" than from abstract shapes.
