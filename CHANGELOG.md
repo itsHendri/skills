@@ -5,6 +5,10 @@ All notable changes to this skill system. Format based on
 
 ## [Unreleased]
 
+### 2026-12-02: whiteboard
+
+- `whiteboard`: new. A project's Whiteboard for mood boards and hand sketches: the starter layout (the object's views, a cut-out to drag and turn, the current options, a sketch area), reading a sketch back with `scripts/board_snapshot.py`, and putting the answer back next to it. From the layered tile stand round, where a sketch pad inside the picker page was too static.
+
 ### 2026-11-25: design-canvas
 
 Changed:

@@ -31,6 +31,7 @@ Slash-only skills are not in the session's list. Type the name to run one.
 |---|---|
 | [`ux-flows`](skills/design/ux-flows/SKILL.md) | Flows, information architecture, navigation, and the flow-level paths (offline, timeout, partial success). |
 | [`design-canvas`](skills/design/design-canvas/SKILL.md) | Every design round for a project on its own Design canvas, from wireframes and directions to versions, with each decision recorded. |
+| [`whiteboard`](skills/design/whiteboard/SKILL.md) | A project's Whiteboard for mood boards and hand sketches: references to draw over with a pen or Apple Pencil, read back and built from. |
 | [`design-system`](skills/design/design-system/SKILL.md) | One naming scheme for a project's variables, the component contract, and `references/STATES.md`, the one list of component states. |
 | [`visual-ui`](skills/design/visual-ui/SKILL.md) | Layout, type, colour, spacing, dark mode, and avoiding the generic AI look. |
 | [`motion-design`](skills/design/motion-design/SKILL.md) | How things move: durations, easing, per-component timing, reduced motion. |
